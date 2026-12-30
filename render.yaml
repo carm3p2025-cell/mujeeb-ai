@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: mujeeb-ai
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "10000"
+      - key: META_VERIFY_TOKEN
+        value: mujeeb_verify_2026
